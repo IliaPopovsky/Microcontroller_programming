@@ -1,0 +1,1 @@
+https://disk.yandex.ru/i/UiW5h6VCvcSu_g
